@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passaporte Italiano - Aula 4</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fcfcfc;
+      color: #333;
+      line-height: 1.7;
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Lora', serif;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 30px;
+      padding: 15px;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #008C45 0%, #F4F5F0 50%, #CD212A 100%);
+      color: #333;
+      border: 1px solid #ddd;
+    }
+    h2 {
+      color: #005a2c; /* Verde escuro */
+      border-bottom: 2px solid #CD212A; /* Vermelho */
+      padding-bottom: 5px;
+      margin-top: 40px;
+    }
+    h3 {
+      color: #b21b22; /* Vermelho escuro */
+    }
+    code {
+      background: #eef8f2;
+      padding: 3px 7px;
+      border-radius: 5px;
+      font-size: 0.95em;
+      border: 1px solid #d0e8d9;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 25px 0;
+      font-size: 1em;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+      vertical-align: middle;
+    }
+    th {
+      background-color: #008C45; /* Verde */
+      color: white;
+      font-weight: 600;
+    }
+    tr:nth-child(even) {
+      background-color: #f8f8f8;
+    }
+    
+    /* Estilo do Botão de Áudio */
+    .audio-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 1.3em;
+      color: #CD212A;
+      vertical-align: middle;
+      transition: transform 0.2s, color 0.2s;
+      padding: 0 5px;
+    }
+    .audio-btn:hover {
+        transform: scale(1.2);
+        color: #008C45;
+    }
+    .audio-btn:active {
+        transform: scale(0.9);
+    }
+
+    .nota-gramatical, .nota-dica, .bloco-cultural {
+      background: #fdfbeA;
+      border-left: 5px solid #008C45; /* Verde */
+      padding: 15px 20px;
+      margin: 25px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .nota-dica { border-left-color: #CD212A; background: #fff0f1; }
+    .bloco-cultural { border-left-color: #005a2c; background: #eef8f2; }
+    
+    .secao-exercicios {
+      background-color: #f4f9ff;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 25px 0;
+      border: 1px solid #d1e3ff;
+    }
+    .exercise-list li { margin-bottom: 15px; }
+    
+    .gabarito-oculto {
+      background-color: #b21b22;
+      color: #b21b22;
+      border-radius: 4px;
+      padding: 2px 6px;
+      font-weight: bold;
+      transition: color 0.3s, background-color 0.3s;
+      cursor: pointer;
+      border: 1px dashed #b21b22;
+      user-select: none;
+    }
+    .gabarito-oculto:hover {
+      background-color: #fff0f1;
+      color: #b21b22;
+    }
+    .pronuncia-guia {
+        font-style: italic;
+        color: #555;
+        font-size: 0.9em;
+    }
+    .ipa {
+        font-family: 'Courier New', Courier, monospace;
+        color: #444;
+        font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Script de Áudio (SpeechSynthesis) -->
+<script>
+    function speak(text) {
+        window.speechSynthesis.cancel();
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = 'it-IT';
+        utterance.rate = 0.9; 
+        utterance.pitch = 1;
+        const voices = window.speechSynthesis.getVoices();
+        const italianVoice = voices.find(voice => voice.lang.includes('it'));
+        if (italianVoice) {
+            utterance.voice = italianVoice;
+        }
+        window.speechSynthesis.speak(utterance);
+    }
+</script>
+
+<h1>📘 Aula 4: Marcando um Compromisso 🇮🇹<br>(Fissare un Appuntamento)</h1>
+
+<!-- Introdução -->
+<h2>1. Introdução</h2>
+<p><em>Ciao e benvenuto/a!</em> Organizar a vida social e profissional na Itália depende de uma habilidade fundamental: saber usar o calendário e o relógio. Na aula de hoje, vamos dominar o tema "A Agenda". Você aprenderá a contar com os <strong>números de 0 a 100</strong>, a se orientar no tempo com os <strong>dias da semana</strong> e os <strong>meses do ano</strong>, e o mais importante: a perguntar e a dizer as <strong>horas e as datas</strong>. Com estas ferramentas, marcar um café com um amigo, agendar uma reunião ou comprar um bilhete de trem se tornará muito mais fácil. <em>È ora di iniziare!</em> (É hora de começar!)</p>
+
+<!-- Vocabulário -->
+<h2>2. Vocabulário-chave: Tempo e Agenda</h2>
+<table>
+  <tr>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+  </tr>
+  <tr>
+    <td><strong>L'appuntamento</strong> <button class="audio-btn" onclick="speak('L\'appuntamento')">🔊</button></td>
+    <td>O compromisso<br><span class="ipa">/lap.pun.taˈmen.to/</span><br><span class="pronuncia-guia">(Lap-pun-ta-MÊN-to)</span></td>
+    <td><strong>Oggi</strong> <button class="audio-btn" onclick="speak('Oggi')">🔊</button></td>
+    <td>Hoje<br><span class="ipa">/ˈɔd.dʒi/</span><br><span class="pronuncia-guia">(Ó-dji)</span></td>
+  </tr>
+  <tr>
+    <td><strong>L'agenda</strong> <button class="audio-btn" onclick="speak('L\'agenda')">🔊</button></td>
+    <td>A agenda<br><span class="ipa">/laˈdʒɛn.da/</span><br><span class="pronuncia-guia">(La-DJÊN-da)</span></td>
+    <td><strong>Domani</strong> <button class="audio-btn" onclick="speak('Domani')">🔊</button></td>
+    <td>Amanhã<br><span class="ipa">/doˈma.ni/</span><br><span class="pronuncia-guia">(Do-MÁ-ni)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il calendario</strong> <button class="audio-btn" onclick="speak('Il calendario')">🔊</button></td>
+    <td>O calendário<br><span class="ipa">/il ka.lenˈda.rjo/</span><br><span class="pronuncia-guia">(Il ca-len-DÁ-rio)</span></td>
+    <td><strong>Ieri</strong> <button class="audio-btn" onclick="speak('Ieri')">🔊</button></td>
+    <td>Ontem<br><span class="ipa">/ˈjɛ.ri/</span><br><span class="pronuncia-guia">(IÉ-ri)</span></td>
+  </tr>
+    <tr>
+    <td><strong>La settimana</strong> <button class="audio-btn" onclick="speak('La settimana')">🔊</button></td>
+    <td>A semana<br><span class="ipa">/la set.tiˈma.na/</span><br><span class="pronuncia-guia">(La set-ti-MÁ-na)</span></td>
+    <td><strong>Dopodomani</strong> <button class="audio-btn" onclick="speak('Dopodomani')">🔊</button></td>
+    <td>Depois de amanhã<br><span class="ipa">/do.po.doˈma.ni/</span><br><span class="pronuncia-guia">(Do-po-do-MÁ-ni)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il fine settimana</strong> <button class="audio-btn" onclick="speak('Il fine settimana')">🔊</button></td>
+    <td>O fim de semana<br><span class="ipa">/il ˈfi.ne set.tiˈma.na/</span><br><span class="pronuncia-guia">(Il FÍ-ne set-ti-MÁ-na)</span></td>
+    <td><strong>Presto</strong> <button class="audio-btn" onclick="speak('Presto')">🔊</button></td>
+    <td>Cedo<br><span class="ipa">/ˈprɛ.sto/</span><br><span class="pronuncia-guia">(PRÉS-to)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Il giorno</strong> <button class="audio-btn" onclick="speak('Il giorno')">🔊</button></td>
+    <td>O dia<br><span class="ipa">/il ˈdʒor.no/</span><br><span class="pronuncia-guia">(Il DJÓR-no)</span></td>
+    <td><strong>Tardi</strong> <button class="audio-btn" onclick="speak('Tardi')">🔊</button></td>
+    <td>Tarde<br><span class="ipa">/ˈtar.di/</span><br><span class="pronuncia-guia">(TÁR-di)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Il mese</strong> <button class="audio-btn" onclick="speak('Il mese')">🔊</button></td>
+    <td>O mês<br><span class="ipa">/il ˈme.ze/</span><br><span class="pronuncia-guia">(Il MÊ-ze)</span></td>
+    <td><strong>Il minuto</strong> <button class="audio-btn" onclick="speak('Il minuto')">🔊</button></td>
+    <td>O minuto<br><span class="ipa">/il miˈnu.to/</span><br><span class="pronuncia-guia">(Il mi-NÚ-to)</span></td>
+  </tr>
+   <tr>
+    <td><strong>L'anno</strong> <button class="audio-btn" onclick="speak('L\'anno')">🔊</button></td>
+    <td>O ano<br><span class="ipa">/ˈlan.no/</span><br><span class="pronuncia-guia">(LÁN-no)</span></td>
+    <td><strong>Il secondo</strong> <button class="audio-btn" onclick="speak('Il secondo')">🔊</button></td>
+    <td>O segundo<br><span class="ipa">/il seˈkon.do/</span><br><span class="pronuncia-guia">(Il se-CÔN-do)</span></td>
+  </tr>
+    <tr>
+    <td><strong>La data</strong> <button class="audio-btn" onclick="speak('La data')">🔊</button></td>
+    <td>A data<br><span class="ipa">/la ˈda.ta/</span><br><span class="pronuncia-guia">(La DÁ-ta)</span></td>
+    <td><strong>L'orologio</strong> <button class="audio-btn" onclick="speak('L\'orologio')">🔊</button></td>
+    <td>O relógio<br><span class="ipa">/lo.roˈlɔ.dʒo/</span><br><span class="pronuncia-guia">(Lo-ro-LÓ-djo)</span></td>
+  </tr>
+    <tr>
+    <td><strong>L'ora</strong> <button class="audio-btn" onclick="speak('L\'ora')">🔊</button></td>
+    <td>A hora<br><span class="ipa">/ˈlo.ra/</span><br><span class="pronuncia-guia">(LÔ-ra)</span></td>
+    <td><strong>Libero/a</strong> <button class="audio-btn" onclick="speak('Libero')">🔊</button></td>
+    <td>Livre<br><span class="ipa">/ˈli.be.ro/</span><br><span class="pronuncia-guia">(LÍ-be-ro/a)</span></td>
+  </tr>
+</table>
+
+<!-- Gramática Essencial -->
+<h2>3. Gramática Essencial</h2>
+<div class="nota-gramatical">
+  <h4>💡 I Numeri Cardinali (0-100)</h4>
+  <p>Dominar os números é essencial. A lógica é parecida com o português, mas atenção a algumas particularidades.</p>
+  <table>
+      <tr><th>Número</th><th>Italiano + Áudio</th><th>Número</th><th>Italiano + Áudio</th><th>Dezenas</th><th>Italiano + Áudio</th></tr>
+      <tr><td>0</td><td>zero <button class="audio-btn" onclick="speak('zero')">🔊</button></td><td>11</td><td>undici <button class="audio-btn" onclick="speak('undici')">🔊</button></td><td>10</td><td>dieci <button class="audio-btn" onclick="speak('dieci')">🔊</button></td></tr>
+      <tr><td>1</td><td>uno <button class="audio-btn" onclick="speak('uno')">🔊</button></td><td>12</td><td>dodici <button class="audio-btn" onclick="speak('dodici')">🔊</button></td><td>20</td><td>venti <button class="audio-btn" onclick="speak('venti')">🔊</button></td></tr>
+      <tr><td>2</td><td>due <button class="audio-btn" onclick="speak('due')">🔊</button></td><td>13</td><td>tredici <button class="audio-btn" onclick="speak('tredici')">🔊</button></td><td>30</td><td>trenta <button class="audio-btn" onclick="speak('trenta')">🔊</button></td></tr>
+      <tr><td>3</td><td>tre <button class="audio-btn" onclick="speak('tre')">🔊</button></td><td>14</td><td>quattordici <button class="audio-btn" onclick="speak('quattordici')">🔊</button></td><td>40</td><td>quaranta <button class="audio-btn" onclick="speak('quaranta')">🔊</button></td></tr>
+      <tr><td>4</td><td>quattro <button class="audio-btn" onclick="speak('quattro')">🔊</button></td><td>15</td><td>quindici <button class="audio-btn" onclick="speak('quindici')">🔊</button></td><td>50</td><td>cinquanta <button class="audio-btn" onclick="speak('cinquanta')">🔊</button></td></tr>
+      <tr><td>5</td><td>cinque <button class="audio-btn" onclick="speak('cinque')">🔊</button></td><td>16</td><td>sedici <button class="audio-btn" onclick="speak('sedici')">🔊</button></td><td>60</td><td>sessanta <button class="audio-btn" onclick="speak('sessanta')">🔊</button></td></tr>
+      <tr><td>6</td><td>sei <button class="audio-btn" onclick="speak('sei')">🔊</button></td><td>17</td><td>diciassette <button class="audio-btn" onclick="speak('diciassette')">🔊</button></td><td>70</td><td>settanta <button class="audio-btn" onclick="speak('settanta')">🔊</button></td></tr>
+      <tr><td>7</td><td>sette <button class="audio-btn" onclick="speak('sette')">🔊</button></td><td>18</td><td>diciotto <button class="audio-btn" onclick="speak('diciotto')">🔊</button></td><td>80</td><td>ottanta <button class="audio-btn" onclick="speak('ottanta')">🔊</button></td></tr>
+      <tr><td>8</td><td>otto <button class="audio-btn" onclick="speak('otto')">🔊</button></td><td>19</td><td>diciannove <button class="audio-btn" onclick="speak('diciannove')">🔊</button></td><td>90</td><td>novanta <button class="audio-btn" onclick="speak('novanta')">🔊</button></td></tr>
+      <tr><td>9</td><td>nove <button class="audio-btn" onclick="speak('nove')">🔊</button></td><td>20</td><td>venti <button class="audio-btn" onclick="speak('venti')">🔊</button></td><td>100</td><td>cento <button class="audio-btn" onclick="speak('cento')">🔊</button></td></tr>
+      <tr><td>10</td><td>dieci <button class="audio-btn" onclick="speak('dieci')">🔊</button></td><td></td><td></td><td></td><td></td></tr>
+  </table>
+  <p><strong>Para formar números compostos (ex: 21, 38):</strong> junte a dezena com a unidade. <strong>Atenção:</strong> se a unidade for <strong>uno (1)</strong> ou <strong>otto (8)</strong>, a vogal final da dezena (venti, trenta, etc.) desaparece.</p>
+  <ul>
+      <li>23 = venti + tre -> <strong>ventitré</strong> <button class="audio-btn" onclick="speak('ventitré')">🔊</button> (com acento)</li>
+      <li>31 = trenta + uno -> <strong>trentuno</strong> <button class="audio-btn" onclick="speak('trentuno')">🔊</button> (sem o 'a')</li>
+      <li>48 = quaranta + otto -> <strong>quarantotto</strong> <button class="audio-btn" onclick="speak('quarantotto')">🔊</button> (sem o 'a')</li>
+      <li>55 = cinquanta + cinque -> <strong>cinquantacinque</strong> <button class="audio-btn" onclick="speak('cinquantacinque')">🔊</button></li>
+  </ul>
+</div>
+
+<div class="nota-gramatical">
+    <h4>💡 Tempo: Giorni, Mesi e Date</h4>
+    <p>Aprenda o vocabulário para se localizar no tempo.</p>
+    <table>
+        <tr><th>Giorni della settimana (Dias da semana)</th><th>Mesi dell'anno (Meses do ano)</th></tr>
+        <tr><td><strong>lunedì</strong> <button class="audio-btn" onclick="speak('lunedì')">🔊</button> (segunda)</td><td><strong>gennaio</strong> <button class="audio-btn" onclick="speak('gennaio')">🔊</button> (janeiro)</td></tr>
+        <tr><td><strong>martedì</strong> <button class="audio-btn" onclick="speak('martedì')">🔊</button> (terça)</td><td><strong>febbraio</strong> <button class="audio-btn" onclick="speak('febbraio')">🔊</button> (fevereiro)</td></tr>
+        <tr><td><strong>mercoledì</strong> <button class="audio-btn" onclick="speak('mercoledì')">🔊</button> (quarta)</td><td><strong>marzo</strong> <button class="audio-btn" onclick="speak('marzo')">🔊</button> (março)</td></tr>
+        <tr><td><strong>giovedì</strong> <button class="audio-btn" onclick="speak('giovedì')">🔊</button> (quinta)</td><td><strong>aprile</strong> <button class="audio-btn" onclick="speak('aprile')">🔊</button> (abril)</td></tr>
+        <tr><td><strong>venerdì</strong> <button class="audio-btn" onclick="speak('venerdì')">🔊</button> (sexta)</td><td><strong>maggio</strong> <button class="audio-btn" onclick="speak('maggio')">🔊</button> (maio)</td></tr>
+        <tr><td><strong>sabato</strong> <button class="audio-btn" onclick="speak('sabato')">🔊</button> (sábado)</td><td><strong>giugno</strong> <button class="audio-btn" onclick="speak('giugno')">🔊</button> (junho)</td></tr>
+        <tr><td><strong>domenica</strong> <button class="audio-btn" onclick="speak('domenica')">🔊</button> (domingo)</td><td><strong>luglio</strong> <button class="audio-btn" onclick="speak('luglio')">🔊</button> (julho)</td></tr>
+        <tr><td></td><td><strong>agosto</strong> <button class="audio-btn" onclick="speak('agosto')">🔊</button> (agosto)</td></tr>
+        <tr><td></td><td><strong>settembre</strong> <button class="audio-btn" onclick="speak('settembre')">🔊</button> (setembro)</td></tr>
+        <tr><td></td><td><strong>ottobre</strong> <button class="audio-btn" onclick="speak('ottobre')">🔊</button> (outubro)</td></tr>
+        <tr><td></td><td><strong>novembre</strong> <button class="audio-btn" onclick="speak('novembre')">🔊</button> (novembro)</td></tr>
+        <tr><td></td><td><strong>dicembre</strong> <button class="audio-btn" onclick="speak('dicembre')">🔊</button> (dezembro)</td></tr>
+    </table>
+    <p><strong>Regras Importantes:</strong> Os dias da semana e os meses são escritos com letra <strong>minúscula</strong>. Todos os dias são masculinos, exceto <em>la domenica</em> (feminino).</p>
+    <p><strong>Para dizer a data (la data):</strong> usa-se a fórmula <strong>il + [número cardinal] + [mês]</strong>. A exceção é o primeiro dia do mês, que se usa "primo".</p>
+    <ul>
+        <li>Ex: Oggi è <strong>il ventuno settembre</strong>. <button class="audio-btn" onclick="speak('Oggi è il ventuno settembre.')">🔊</button> (Hoje é 21 de setembro.)</li>
+        <li>Ex: Il mio compleanno è <strong>il primo aprile</strong>. <button class="audio-btn" onclick="speak('Il mio compleanno è il primo aprile.')">🔊</button> (Meu aniversário é 1º de abril.)</li>
+    </ul>
+</div>
+
+<div class="nota-gramatical">
+    <h4>💡 Chiedere e Dire l'Ora (Perguntar e Dizer as Horas)</h4>
+    <p>Para perguntar as horas, use: <strong>Che ora è?</strong> ou <strong>Che ore sono?</strong></p>
+    <p>Para responder, a estrutura muda:</p>
+    <table>
+        <tr><th>Situação</th><th>Estrutura</th><th>Exemplo + Áudio</th></tr>
+        <tr><td>Para 1:00</td><td><strong>È l'una.</strong></td><td>È l'una di notte. <button class="audio-btn" onclick="speak('È l\'una di notte.')">🔊</button> (É uma da manhã.)</td></tr>
+        <tr><td>Para todas as outras horas</td><td><strong>Sono le...</strong></td><td>Sono le tre del pomeriggio. <button class="audio-btn" onclick="speak('Sono le tre del pomeriggio.')">🔊</button> (São três da tarde.)</td></tr>
+        <tr><td>Para meio-dia e meia-noite</td><td><strong>È mezzogiorno. / È mezzanotte.</strong></td><td>È mezzogiorno, andiamo a pranzo. <button class="audio-btn" onclick="speak('È mezzogiorno, andiamo a pranzo.')">🔊</button></td></tr>
+    </table>
+     <p><strong>Para adicionar os minutos:</strong></p>
+    <ul>
+        <li><strong>e</strong> (+ minutos): Sono le dieci <strong>e</strong> dieci (10:10). <button class="audio-btn" onclick="speak('Sono le dieci e dieci')">🔊</button></li>
+        <li><strong>e un quarto</strong> (+15): Sono le nove <strong>e un quarto</strong> (9:15). <button class="audio-btn" onclick="speak('Sono le nove e un quarto')">🔊</button></li>
+        <li><strong>e mezza</strong> (+30): Sono le due <strong>e mezza</strong> (2:30). <button class="audio-btn" onclick="speak('Sono le due e mezza')">🔊</button></li>
+        <li><strong>meno</strong> (- minutos): Sono le dieci <strong>meno</strong> venti (9:40 - "São dez menos vinte"). <button class="audio-btn" onclick="speak('Sono le dieci meno venti')">🔊</button></li>
+        <li><strong>meno un quarto</strong> (-15): Sono le tre <strong>meno un quarto</strong> (2:45). <button class="audio-btn" onclick="speak('Sono le tre meno un quarto')">🔊</button></li>
+    </ul>
+</div>
+
+<!-- Frases Essenciais -->
+<h2>4. Frases Essenciais para o Dia a Dia</h2>
+<table>
+    <tr><th>Italiano + Áudio</th><th>Pronúncia (IPA / Simplificada)</th><th>Tradução</th></tr>
+    <tr><td>1. Che ora è, per favore? <button class="audio-btn" onclick="speak('Che ora è, per favore?')">🔊</button></td><td><span class="ipa">/ke ˈo.ra ɛ per faˈvo.re/</span><br><span class="pronuncia-guia">(Ke Ô-ra é, per fa-VÔ-re?)</span></td><td>Que horas são, por favor?</td></tr>
+    <tr><td>2. Sono le dieci in punto. <button class="audio-btn" onclick="speak('Sono le dieci in punto.')">🔊</button></td><td><span class="ipa">/ˈso.no le ˈdjɛ.tʃi in ˈpun.to/</span><br><span class="pronuncia-guia">(SÔ-no le DIÉ-tchi in PÚN-to)</span></td><td>São dez horas em ponto.</td></tr>
+    <tr><td>3. È l'una e un quarto. <button class="audio-btn" onclick="speak('È l\'una e un quarto.')">🔊</button></td><td><span class="ipa">/ɛ ˈlu.na e un ˈkwar.to/</span><br><span class="pronuncia-guia">(É LÚ-na e un QUÁR-to)</span></td><td>É uma e quinze.</td></tr>
+    <tr><td>4. Sono le sei e mezza di sera. <button class="audio-btn" onclick="speak('Sono le sei e mezza di sera.')">🔊</button></td><td><span class="ipa">/ˈso.no le ˈsɛi e ˈmɛd.dza di ˈse.ra/</span><br><span class="pronuncia-guia">(SÔ-no le SÉI e MÉ-dza di SÊ-ra)</span></td><td>São seis e meia da noite.</td></tr>
+    <tr><td>5. Ci vediamo alle otto meno un quarto. <button class="audio-btn" onclick="speak('Ci vediamo alle otto meno un quarto.')">🔊</button></td><td><span class="ipa">/tʃi veˈdja.mo ˈal.le ˈɔt.to ˈme.no un ˈkwar.to/</span><br><span class="pronuncia-guia">(Tchi ve-DIÁ-mo ÁL-le ÓT-to MÊ-no un QUÁR-to)</span></td><td>Nos vemos às 7:45.</td></tr>
+    <tr><td>6. A che ora hai l'appuntamento? <button class="audio-btn" onclick="speak('A che ora hai l\'appuntamento?')">🔊</button></td><td><span class="ipa">/a ke ˈo.ra ˈai lap.pun.taˈmen.to/</span><br><span class="pronuncia-guia">(A ke Ô-ra ái lap-pun-ta-MÊN-to?)</span></td><td>A que horas você tem o compromisso?</td></tr>
+    <tr><td>7. Ho un appuntamento alle undici. <button class="audio-btn" onclick="speak('Ho un appuntamento alle undici.')">🔊</button></td><td><span class="ipa">/ɔ un ap.pun.taˈmen.to ˈal.le ˈun.di.tʃi/</span><br><span class="pronuncia-guia">(Ó un ap-pun-ta-MÊN-to ÁL-le ÚN-di-tchi)</span></td><td>Tenho um compromisso às onze.</td></tr>
+    <tr><td>8. Che giorno è oggi? <button class="audio-btn" onclick="speak('Che giorno è oggi?')">🔊</button></td><td><span class="ipa">/ke ˈdʒor.no ɛ ˈɔd.dʒi/</span><br><span class="pronuncia-guia">(Ke DJÓR-no é Ó-dji?)</span></td><td>Que dia é hoje?</td></tr>
+    <tr><td>9. Oggi è lunedì. <button class="audio-btn" onclick="speak('Oggi è lunedì.')">🔊</button></td><td><span class="ipa">/ˈɔd.dʒi ɛ lu.neˈdi/</span><br><span class="pronuncia-guia">(Ó-dji é lu-ne-DÍ)</span></td><td>Hoje é segunda-feira.</td></tr>
+    <tr><td>10. Domani è il mio compleanno. <button class="audio-btn" onclick="speak('Domani è il mio compleanno.')">🔊</button></td><td><span class="ipa">/doˈma.ni ɛ il ˈmi.o kom.pleˈan.no/</span><br><span class="pronuncia-guia">(Do-MÁ-ni é il MÍ-o com-ple-ÁN-no)</span></td><td>Amanhã é meu aniversário.</td></tr>
+    <tr><td>11. Ieri era domenica. <button class="audio-btn" onclick="speak('Ieri era domenica.')">🔊</button></td><td><span class="ipa">/ˈjɛ.ri ˈɛ.ra doˈme.ni.ka/</span><br><span class="pronuncia-guia">(IÉ-ri É-ra do-MÊ-ni-ca)</span></td><td>Ontem foi domingo.</td></tr>
+    <tr><td>12. Che data è oggi? <button class="audio-btn" onclick="speak('Che data è oggi?')">🔊</button></td><td><span class="ipa">/ke ˈda.ta ɛ ˈɔd.dʒi/</span><br><span class="pronuncia-guia">(Ke DÁ-ta é Ó-dji?)</span></td><td>Qual é a data de hoje?</td></tr>
+    <tr><td>13. Oggi è il quindici marzo. <button class="audio-btn" onclick="speak('Oggi è il quindici marzo.')">🔊</button></td><td><span class="ipa">/ˈɔd.dʒi ɛ il ˈkwin.di.tʃi ˈmar.tso/</span><br><span class="pronuncia-guia">(Ó-dji é il QUÍN-di-tchi MÁR-tso)</span></td><td>Hoje é quinze de março.</td></tr>
+    <tr><td>14. Sono nato il primo gennaio. <button class="audio-btn" onclick="speak('Sono nato il primo gennaio.')">🔊</button></td><td><span class="ipa">/ˈso.no ˈna.to il ˈpri.mo dʒenˈna.jo/</span><br><span class="pronuncia-guia">(SÔ-no NÁ-to il PRÍ-mo djen-NÁ-io)</span></td><td>Eu nasci no dia primeiro de janeiro.</td></tr>
+    <tr><td>15. Il prossimo mese vado in vacanza. <button class="audio-btn" onclick="speak('Il prossimo mese vado in vacanza.')">🔊</button></td><td><span class="ipa">/il ˈprɔs.si.mo ˈme.ze ˈva.do in vaˈkan.tsa/</span><br><span class="pronuncia-guia">(Il PRÓS-si-mo MÊ-ze VÁ-do in va-CÁN-tsa)</span></td><td>No próximo mês eu saio de férias.</td></tr>
+    <tr><td>16. La riunione è giovedì alle tre. <button class="audio-btn" onclick="speak('La riunione è giovedì alle tre.')">🔊</button></td><td><span class="ipa">/la ri.uˈnjo.ne ɛ dʒo.veˈdi ˈal.le ˈtre/</span><br><span class="pronuncia-guia">(La ri-u-NIÔ-ne é djo-ve-DÍ ÁL-le tré)</span></td><td>A reunião é na quinta-feira às três.</td></tr>
+    <tr><td>17. Sei libero venerdì sera? <button class="audio-btn" onclick="speak('Sei libero venerdì sera?')">🔊</button></td><td><span class="ipa">/ˈsɛi ˈli.be.ro ve.nerˈdi ˈse.ra/</span><br><span class="pronuncia-guia">(Séi LÍ-be-ro ve-ner-DÍ SÊ-ra?)</span></td><td>Você está livre na sexta à noite?</td></tr>
+    <tr><td>18. No, sabato ho un impegno. <button class="audio-btn" onclick="speak('No, sabato ho un impegno.')">🔊</button></td><td><span class="ipa">/ˈnɔ ˈsa.ba.to ɔ un imˈpeɲ.ɲo/</span><br><span class="pronuncia-guia">(Nó, SÁ-ba-to ó un im-PÊ-nho)</span></td><td>Não, no sábado eu tenho um compromisso.</td></tr>
+    <tr><td>19. Il negozio apre alle nove e chiude alle sette. <button class="audio-btn" onclick="speak('Il negozio apre alle nove e chiude alle sette.')">🔊</button></td><td><span class="ipa">/il neˈɡɔt.tsjo ˈa.pre ˈal.le ˈnɔ.ve e ˈkju.de ˈal.le ˈsɛt.te/</span><br><span class="pronuncia-guia">(Il ne-GÓ-tsio Á-pre ÁL-le NÓ-ve e QUIÚ-de ÁL-le SÉT-te)</span></td><td>A loja abre às nove e fecha às sete.</td></tr>
+    <tr><td>20. La lezione dura un'ora. <button class="audio-btn" onclick="speak('La lezione dura un\'ora.')">🔊</button></td><td><span class="ipa">/la letˈtsjo.ne ˈdu.ra uˈno.ra/</span><br><span class="pronuncia-guia">(La le-TSIÔ-ne DÚ-ra u-NÔ-ra)</span></td><td>A aula dura uma hora.</td></tr>
+    <tr><td>21. L'anno scorso sono stato in Italia. <button class="audio-btn" onclick="speak('L\'anno scorso sono stato in Italia.')">🔊</button></td><td><span class="ipa">/ˈlan.no ˈskor.so ˈso.no ˈsta.to in iˈta.lja/</span><br><span class="pronuncia-guia">(LÁN-no SCÓR-so SÔ-no STÁ-to in i-TÁ-lia)</span></td><td>No ano passado eu estive na Itália.</td></tr>
+    <tr><td>22. La settimana prossima ho un esame. <button class="audio-btn" onclick="speak('La settimana prossima ho un esame.')">🔊</button></td><td><span class="ipa">/la set.tiˈma.na ˈprɔs.si.ma ɔ un eˈza.me/</span><br><span class="pronuncia-guia">(La set-ti-MÁ-na PRÓS-si-ma ó un e-ZÁ-me)</span></td><td>Na próxima semana eu tenho uma prova.</td></tr>
+    <tr><td>23. Il mio orologio è cinque minuti avanti. <button class="audio-btn" onclick="speak('Il mio orologio è cinque minuti avanti.')">🔊</button></td><td><span class="ipa">/il ˈmi.o o.roˈlɔ.dʒo ɛ ˈtʃiŋ.kwe miˈnu.ti aˈvan.ti/</span><br><span class="pronuncia-guia">(Il MÍ-o o-ro-LÓ-djo é TCHÍN-que mi-NÚ-ti a-VÁN-ti)</span></td><td>Meu relógio está cinco minutos adiantado.</td></tr>
+    <tr><td>24. Sono le undici meno dieci. <button class="audio-btn" onclick="speak('Sono le undici meno dieci.')">🔊</button></td><td><span class="ipa">/ˈso.no le ˈun.di.tʃi ˈme.no ˈdjɛ.tʃi/</span><br><span class="pronuncia-guia">(SÔ-no le ÚN-di-tchi MÊ-no DIÉ-tchi)</span></td><td>São 10:50.</td></tr>
+    <tr><td>25. Natale è il venticinque dicembre. <button class="audio-btn" onclick="speak('Natale è il venticinque dicembre.')">🔊</button></td><td><span class="ipa">/naˈta.le ɛ il ven.tiˈtʃiŋ.kwe diˈtʃɛm.bre/</span><br><span class="pronuncia-guia">(Na-TÁ-le é il ven-ti-TCHÍN-que di-TCHÊM-bre)</span></td><td>O Natal é em 25 de dezembro.</td></tr>
+    <tr><td>26. Il treno arriva verso mezzogiorno. <button class="audio-btn" onclick="speak('Il treno arriva verso mezzogiorno.')">🔊</button></td><td><span class="ipa">/il ˈtrɛ.no arˈri.va ˈvɛr.so med.dzoˈdʒor.no/</span><br><span class="pronuncia-guia">(Il TRÉ-no ar-RÍ-va VÉR-so me-dzo-DJÓR-no)</span></td><td>O trem chega por volta do meio-dia.</td></tr>
+    <tr><td>27. Dobbiamo essere lì entro le sei. <button class="audio-btn" onclick="speak('Dobbiamo essere lì entro le sei.')">🔊</button></td><td><span class="ipa">/dobˈbja.mo ˈɛs.se.re ˈli ˈen.tro le ˈsɛi/</span><br><span class="pronuncia-guia">(Dob-BIÁ-mo ÉS-se-re lí ÊN-tro le SÉI)</span></td><td>Temos que estar lá até as seis.</td></tr>
+    <tr><td>28. Quale giorno preferisci? Martedì o mercoledì? <button class="audio-btn" onclick="speak('Quale giorno preferisci? Martedì o mercoledì?')">🔊</button></td><td><span class="ipa">/ˈkwa.le ˈdʒor.no pre.feˈri.ʃi mar.teˈdi o mer.ko.leˈdi/</span><br><span class="pronuncia-guia">(QUÁ-le DJÓR-no pre-fe-RÍ-shi? Mar-te-DÍ o mer-co-le-DÍ?)</span></td><td>Qual dia você prefere? Terça ou quarta?</td></tr>
+    <tr><td>29. Ho settantasei anni. <button class="audio-btn" onclick="speak('Ho settantasei anni.')">🔊</button></td><td><span class="ipa">/ɔ set.tan.taˈsɛi ˈan.ni/</span><br><span class="pronuncia-guia">(Ó set-tan-ta-SÉI ÁN-ni)</span></td><td>Tenho setenta e seis anos.</td></tr>
+    <tr><td>30. Il mio numero fortunato è il tredici. <button class="audio-btn" onclick="speak('Il mio numero fortunato è il tredici.')">🔊</button></td><td><span class="ipa">/il ˈmi.o ˈnu.me.ro for.tuˈna.to ɛ il ˈtre.di.tʃi/</span><br><span class="pronuncia-guia">(Il MÍ-o NÚ-me-ro for-tu-NÁ-to é il TRÉ-di-tchi)</span></td><td>Meu número da sorte é o treze.</td></tr>
+    <tr><td>31. L'autobus numero quarantotto. <button class="audio-btn" onclick="speak('L\'autobus numero quarantotto.')">🔊</button></td><td><span class="ipa">/ˈlau.to.bus ˈnu.me.ro kwa.ranˈtɔt.to/</span><br><span class="pronuncia-guia">(LÁU-to-bus NÚ-me-ro qua-ran-TÓT-to)</span></td><td>O ônibus número quarenta e oito.</td></tr>
+    <tr><td>32. Ci sono dodici mesi in un anno. <button class="audio-btn" onclick="speak('Ci sono dodici mesi in un anno.')">🔊</button></td><td><span class="ipa">/tʃi ˈso.no ˈdo.di.tʃi ˈme.zi in un ˈan.no/</span><br><span class="pronuncia-guia">(Tchi SÔ-no DÓ-di-tchi MÊ-zi in un ÁN-no)</span></td><td>Há doze meses em um ano.</td></tr>
+    <tr><td>33. E sette giorni in una settimana. <button class="audio-btn" onclick="speak('E sette giorni in una settimana.')">🔊</button></td><td><span class="ipa">/e ˈsɛt.te ˈdʒor.ni in ˈu.na set.tiˈma.na/</span><br><span class="pronuncia-guia">(E SÉT-te DJÓR-ni in Ú-na set-ti-MÁ-na)</span></td><td>E sete dias em uma semana.</td></tr>
+    <tr><td>34. La festa è sabato sera alle nove. <button class="audio-btn" onclick="speak('La festa è sabato sera alle nove.')">🔊</button></td><td><span class="ipa">/la ˈfɛ.sta ɛ ˈsa.ba.to ˈse.ra ˈal.le ˈnɔ.ve/</span><br><span class="pronuncia-guia">(La FÉS-ta é SÁ-ba-to SÊ-ra ÁL-le NÓ-ve)</span></td><td>A festa é no sábado à noite às nove.</td></tr>
+    <tr><td>35. Fissiamo un appuntamento per la prossima settimana? <button class="audio-btn" onclick="speak('Fissiamo un appuntamento per la prossima settimana?')">🔊</button></td><td><span class="ipa">/fisˈsja.mo un ap.pun.taˈmen.to per la ˈprɔs.si.ma set.tiˈma.na/</span><br><span class="pronuncia-guia">(Fis-SIÁ-mo un ap-pun-ta-MÊN-to per la PRÓS-si-ma set-ti-MÁ-na?)</span></td><td>Marcamos um compromisso para a próxima semana?</td></tr>
+    <tr><td>36. Certo, per me va bene martedì pomeriggio. <button class="audio-btn" onclick="speak('Certo, per me va bene martedì pomeriggio.')">🔊</button></td><td><span class="ipa">/ˈtʃɛr.to per me va ˈbɛ.ne mar.teˈdi po.meˈrid.dʒo/</span><br><span class="pronuncia-guia">(TCHÉR-to, per mé va BÉ-ne mar-te-DÍ po-me-RÍ-djo)</span></td><td>Claro, para mim está bom na terça à tarde.</td></tr>
+    <tr><td>37. Allora ci vediamo martedì alle quattro e un quarto. <button class="audio-btn" onclick="speak('Allora ci vediamo martedì alle quattro e un quarto.')">🔊</button></td><td><span class="ipa">/alˈlo.ra tʃi veˈdja.mo mar.teˈdi ˈal.le ˈkwat.tro e un ˈkwar.to/</span><br><span class="pronuncia-guia">(Al-LÔ-ra tchi ve-DIÁ-mo mar-te-DÍ ÁL-le QUÁT-tro e un QUÁR-to)</span></td><td>Então nos vemos na terça às 4:15.</td></tr>
+    <tr><td>38. Perfetto, a dopodomani! <button class="audio-btn" onclick="speak('Perfetto, a dopodomani!')">🔊</button></td><td><span class="ipa">/perˈfɛt.to a do.po.doˈma.ni/</span><br><span class="pronuncia-guia">(Per-FÉT-to, a do-po-do-MÁ-ni!)</span></td><td>Perfeito, até depois de amanhã!</td></tr>
+    <tr><td>39. Il mio volo parte alle sei del mattino. <button class="audio-btn" onclick="speak('Il mio volo parte alle sei del mattino.')">🔊</button></td><td><span class="ipa">/il ˈmi.o ˈvo.lo ˈpar.te ˈal.le ˈsɛi del matˈti.no/</span><br><span class="pronuncia-guia">(Il MÍ-o VÔ-lo PÁR-te ÁL-le SÉI del mat-TÍ-no)</span></td><td>Meu voo parte às seis da manhã.</td></tr>
+    <tr><td>40. Devo svegliarmi molto presto. <button class="audio-btn" onclick="speak('Devo svegliarmi molto presto.')">🔊</button></td><td><span class="ipa">/ˈde.vo zveʎˈʎar.mi ˈmol.to ˈprɛ.sto/</span><br><span class="pronuncia-guia">(DÊ-vo zve-LHIÁR-mi MÓL-to PRÉS-to)</span></td><td>Tenho que acordar muito cedo.</td></tr>
+    <tr><td>41. In Italia, agosto è il mese delle ferie. <button class="audio-btn" onclick="speak('In Italia, agosto è il mese delle ferie.')">🔊</button></td><td><span class="ipa">/in iˈta.lja aˈɡo.sto ɛ il ˈme.ze ˈdel.le ˈfɛ.rje/</span><br><span class="pronuncia-guia">(In i-TÁ-lia, a-GÔS-to é il MÊ-ze DÉL-le FÉ-rie)</span></td><td>Na Itália, agosto é o mês das férias.</td></tr>
+    <tr><td>42. L'anno ha trecentosessantacinque giorni. <button class="audio-btn" onclick="speak('L\'anno ha trecentosessantacinque giorni.')">🔊</button></td><td><span class="ipa">/ˈlan.no a tre.tʃɛn.to.ses.san.taˈtʃiŋ.kwe ˈdʒor.ni/</span><br><span class="pronuncia-guia">(LÁN-no á tre-tchên-to-ses-san-ta-TCHÍN-que DJÓR-ni)</span></td><td>O ano tem trezentos e sessenta e cinco dias.</td></tr>
+    <tr><td>43. È quasi mezzanotte, vado a dormire. <button class="audio-btn" onclick="speak('È quasi mezzanotte, vado a dormire.')">🔊</button></td><td><span class="ipa">/ɛ ˈkwa.zi med.dzaˈnɔt.te ˈva.do a dorˈmi.re/</span><br><span class="pronuncia-guia">(É QUÁ-zi me-dza-NÓT-te, VÁ-do a dor-MÍ-re)</span></td><td>É quase meia-noite, vou dormir.</td></tr>
+    <tr><td>44. Il film inizia tra dieci minuti. <button class="audio-btn" onclick="speak('Il film inizia tra dieci minuti.')">🔊</button></td><td><span class="ipa">/il ˈfilm iˈnit.tsja tra ˈdjɛ.tʃi miˈnu.ti/</span><br><span class="pronuncia-guia">(Il film i-NÍ-tsia tra DIÉ-tchi mi-NÚ-ti)</span></td><td>O filme começa em dez minutos.</td></tr>
+    <tr><td>45. Ho un esame il trentuno ottobre. <button class="audio-btn" onclick="speak('Ho un esame il trentuno ottobre.')">🔊</button></td><td><span class="ipa">/ɔ un eˈza.me il trenˈtu.no otˈto.bre/</span><br><span class="pronuncia-guia">(Ó un e-ZÁ-me il tren-TÚ-no ot-TÔ-bre)</span></td><td>Tenho uma prova em 31 de outubro.</td></tr>
+    <tr><td>46. Ci sono sessanta secondi in un minuto. <button class="audio-btn" onclick="speak('Ci sono sessanta secondi in un minuto.')">🔊</button></td><td><span class="ipa">/tʃi ˈso.no sesˈsan.ta seˈkon.di in un miˈnu.to/</span><br><span class="pronuncia-guia">(Tchi SÔ-no ses-SÁN-ta se-CÔN-di in un mi-NÚ-to)</span></td><td>Há sessenta segundos em um minuto.</td></tr>
+    <tr><td>47. E sessanta minuti in un'ora. <button class="audio-btn" onclick="speak('E sessanta minuti in un\'ora.')">🔊</button></td><td><span class="ipa">/e sesˈsan.ta miˈnu.ti in uˈno.ra/</span><br><span class="pronuncia-guia">(E ses-SÁN-ta mi-NÚ-ti in u-NÔ-ra)</span></td><td>E sessenta minutos em uma hora.</td></tr>
+    <tr><td>48. La mia agenda è piena questa settimana. <button class="audio-btn" onclick="speak('La mia agenda è piena questa settimana.')">🔊</button></td><td><span class="ipa">/la ˈmi.a aˈdʒɛn.da ɛ ˈpjɛ.na ˈkwe.sta set.tiˈma.na/</span><br><span class="pronuncia-guia">(La MÍ-a a-DJÊN-da é PIÉ-na QUÊS-ta set-ti-MÁ-na)</span></td><td>Minha agenda está cheia esta semana.</td></tr>
+    <tr><td>49. Possiamo vederci dopo le cinque? <button class="audio-btn" onclick="speak('Possiamo vederci dopo le cinque?')">🔊</button></td><td><span class="ipa">/posˈsja.mo veˈder.tʃi ˈdɔ.po le ˈtʃiŋ.kwe/</span><br><span class="pronuncia-guia">(Pos-SIÁ-mo ve-DÉR-tchi DÔ-po le TCHÍN-que?)</span></td><td>Podemos nos ver depois das cinco?</td></tr>
+    <tr><td>50. Va bene, ci sentiamo domani per confermare. <button class="audio-btn" onclick="speak('Va bene, ci sentiamo domani per confermare.')">🔊</button></td><td><span class="ipa">/va ˈbɛ.ne tʃi senˈtja.mo doˈma.ni per kon.ferˈma.re/</span><br><span class="pronuncia-guia">(Va BÉ-ne, tchi sen-TIÁ-mo do-MÁ-ni per con-fer-MÁ-re)</span></td><td>Ok, nos falamos amanhã para confirmar.</td></tr>
+</table>
+
+<!-- Texto para Análise -->
+<h2>5. Texto para Análise: La Pausa Pranzo</h2>
+<p><strong>Leitura em Italiano:</strong></p>
+<p>
+In Italia, la gestione del tempo durante la giornata lavorativa ha le sue regole non scritte. Una delle più importanti è la "pausa pranzo". Generalmente, quasi tutte le attività, dai negozi agli uffici pubblici, chiudono per un periodo di tempo che va da un'ora e mezza a due ore, di solito tra le 12:30 e le 15:00. Questo non è visto come un'interruzione, ma come una parte fondamentale del giorno. È il momento per tornare a casa, se possibile, e mangiare un pasto completo con la famiglia. Non è comune mangiare un panino veloce alla scrivania. La pausa pranzo è un diritto e un rito sociale. Per chi organizza un appuntamento di lavoro, è fondamentale ricordare questa abitudine: è molto difficile, e considerato poco rispettoso, fissare una riunione all'una del pomeriggio. Bisogna sempre pianificare le proprie attività "prima di pranzo" o "dopo pranzo". Questa tradizione mostra quanto sia importante per gli italiani bilanciare il lavoro con la vita personale e il piacere della tavola.
+</p>
+<p><strong>Pergunta:</strong> Por que é uma má ideia marcar um compromisso de trabalho à uma da tarde na Itália?</p>
+<ol type="A">
+  <li>Porque é o horário de maior trânsito nas cidades.</li>
+  <li>Porque coincide com a "pausa pranzo", um momento considerado sagrado para a refeição.</li>
+  <li>Porque os escritórios só abrem às duas da tarde.</li>
+</ol>
+<p><strong>Gabarito:</strong> <span class="gabarito-oculto">Resposta correta: B</span></p>
+
+<!-- Exercícios -->
+<h2>6. Exercícios de Fixação 📝</h2>
+<div class="secao-exercicios">
+  <h4>Exercícios</h4>
+  <ol class="exercise-list">
+    <li>Escreva o número por extenso: 99 -> <span class="gabarito-oculto">novantanove</span></li>
+    <li>Que horas são? 13:30 -> <span class="gabarito-oculto">È l'una e mezza.</span></li>
+    <li>Como se diz em italiano: "28 de abril"? -> <span class="gabarito-oculto">il ventotto aprile</span></li>
+    <li>Escreva o número por extenso: 41 -> <span class="gabarito-oculto">quarantuno</span></li>
+    <li>Se hoje é quarta-feira (mercoledì), que dia é depois de amanhã (dopodomani)? -> <span class="gabarito-oculto">venerdì</span></li>
+    <li>Que horas são? 10:45 -> <span class="gabarito-oculto">Sono le undici meno un quarto.</span></li>
+    <li>Qual é o oitavo mês do ano? -> <span class="gabarito-oculto">agosto</span></li>
+    <li>Escreva a data por extenso: 01/12 -> <span class="gabarito-oculto">il primo dicembre</span></li>
+    <li>Que horas são? 17:15 -> <span class="gabarito-oculto">Sono le cinque e un quarto.</span></li>
+    <li>Complete a frase: Il giorno dopo il sabato è la ________. -> <span class="gabarito-oculto">domenica</span></li>
+  </ol>
+</div>
+
+<!-- Pronúncia -->
+<h2>8. Pronúncia e Repetição 🔉</h2>
+<div class="nota-dica">
+  <h4>Dica de Pronúncia: As Vogais Abertas e Fechadas (E / O)</h4>
+  <p>Em italiano, as vogais 'e' e 'o' podem ter um som aberto (como em "p<strong>é</strong>" e "s<strong>ó</strong>") ou um som fechado (como em "m<strong>ê</strong>s" e "av<strong>ô</strong>"). Essa diferença pode mudar o significado da palavra. Não há uma regra fixa, mas a prática ajuda a reconhecer.</p>
+  <ul>
+    <li><strong>"E" Aberta (è):</strong>
+      <ul>
+        <li>Ex: B<strong>e</strong>ne (B<strong>É</strong>-ne - bem), V<strong>e</strong>nti (V<strong>É</strong>N-ti - ventos), S<strong>e</strong>tte (S<strong>É</strong>T-te - sete)</li>
+      </ul>
+    </li>
+    <li><strong>"E" Fechada (é):</strong>
+      <ul>
+        <li>Ex: V<strong>e</strong>nti (V<strong>Ê</strong>N-ti - vinte), M<strong>e</strong>se (M<strong>Ê</strong>-ze - mês), P<strong>e</strong>rché (Per-K<strong>É</strong> - por quê)</li>
+      </ul>
+    </li>
+    <li><strong>"O" Aberta (ò):</strong>
+      <ul>
+        <li>Ex: N<strong>o</strong>ve (N<strong>Ó</strong>-ve - nove), <strong>O</strong>tto (<strong>Ó</strong>T-to - oito), Scu<strong>o</strong>la (SKU<strong>Ó</strong>-la - escola)</li>
+      </ul>
+    </li>
+    <li><strong>"O" Fechada (ó):</strong>
+      <ul>
+        <li>Ex: S<strong>o</strong>le (S<strong>Ô</strong>-le - sol), Gi<strong>o</strong>rno (DJ<strong>Ô</strong>R-no - dia), M<strong>o</strong>ndo (M<strong>Ô</strong>N-do - mundo)</li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+<!-- Expressões culturais -->
+<h2>9. Expressões Culturais 🇮🇹</h2>
+<div class="bloco-cultural">
+  <h4>Il Quarto d'Ora Accademico</h4>
+  <p>Na Itália, especialmente no ambiente universitário, mas também em alguns contextos sociais, existe o conceito de <strong>"quarto d'ora accademico"</strong> (o quarto de hora acadêmico). É uma tolerância não oficial de 15 minutos de atraso para o início de uma aula ou de um evento. Se uma aula está marcada para as 10:00, é socialmente aceitável que ela comece às 10:15. No entanto, cuidado! Isso não se aplica a todos os compromissos. Para uma consulta médica, uma reunião de trabalho importante ou um horário de trem, a pontualidade (<em>la puntualità</em>) é esperada e essencial. É uma daquelas nuances culturais que se aprende com o tempo e a observação.</p>
+</div>
+
+<!-- Resumo -->
+<h2>10. Resumo da Aula 📑</h2>
+<ul>
+  <li>Os <strong>números de 0 a 100</strong> são a base para falar de tempo, datas e muito mais.</li>
+  <li>Os <strong>dias da semana e meses do ano</strong> são escritos com letra minúscula.</li>
+  <li>Para perguntar as horas: <strong>Che ora è? / Che ore sono?</strong></li>
+  <li>Para responder as horas: <strong>È l'una</strong> para 1:00 e <strong>Sono le...</strong> para as demais.</li>
+  <li>A fórmula para a data é: <strong>il + número + mês</strong> (ex: <em>il dieci giugno</em>).</li>
+</ul>
+
+<!-- Desafio -->
+<h2>11. Desafio da Aula 🚀</h2>
+<p>Você precisa marcar um café com um amigo italiano. Escreva um mini-diálogo de 4 linhas. Na sua fala, proponha um dia e uma hora. Na fala do seu amigo, ele diz que não pode e propõe um novo dia e uma nova hora. Use o vocabulário e as estruturas que aprendeu. <em>In bocca al lupo!</em></p>
+
+</body>
+</html>
